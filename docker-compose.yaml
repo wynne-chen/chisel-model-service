@@ -1,0 +1,11 @@
+services:
+  model:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lectern-chisel-model
+    ports:
+      - 3000:3000
+    restart: always
+    # env_file: .env
+

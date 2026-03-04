@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "chisel-model-service"
+version = "0.1.0"
+description = "YOLO segmentation model service with 4 single-class ONNX models"
+authors = ["wynne <chen.wynne@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+litserve = "^0.2.12"
+fastapi = "^0.104.0"
+opencv-python-headless = "^4.8.0"
+numpy = "^1.24.0"
+pillow = "^10.0.0"
+python-dotenv = "^1.1.1"
+pydantic = "^2.5.0"
+onnxruntime = "^1.16.0"
+# For GPU support, uncomment the next line and comment the above
+# onnxruntime-gpu = "^1.16.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
